@@ -1,5 +1,5 @@
 ---
-title: "CS336 Ders 14: Ham Veriden Eğitim Verisine: Filtreleme, MinHash ve LSH ile Deduplication, Veri Karışımı"
+title: "Ham Veriden Eğitim Verisine: Filtreleme, MinHash ve LSH ile Deduplication, Veri Karışımı"
 date: "2026-12-07"
 excerpt: "Milyarlarca doküman arasında yakın kopyaları doğrusal zamanda nasıl buluruz? Stanford CS336 Ders 14 notlarım: kalite sınıflandırıcıları, MinHash'in neden Jaccard'a eşit olduğu, LSH S-eğrisi, band ve satır seçimi, veri karışımında epoch tuzağı."
 tags: ["LLM", "Data", "Deduplication", "MinHash", "CS336"]

@@ -1,12 +1,12 @@
 ---
-title: "CS336 Ders 6: Önce Ölç, Sonra Kernel Yaz: Benchmark, Profiler, torch.compile ve Triton"
+title: "Önce Ölç, Sonra Kernel Yaz: Benchmark, Profiler, torch.compile ve Triton"
 date: "2026-12-07"
 excerpt: "Fusion gerçekten kaç kat hızlandırıyor, elle yazılmış bir Triton kernel PyTorch'u geçebilir mi? Stanford CS336 altıncı ders ve kendi RTX 4090 ölçümlerim: matmul ölçekleme, GELU fusion, Triton softmax, row sum ve matmul+ReLU."
 tags: ["GPU", "CS336", "Triton", "Benchmark", "torch.compile", "Kernel"]
 published: true
 ---
 
-# CS336 Ders 6: Önce Ölç, Sonra Kernel Yaz: Benchmark, Profiler, torch.compile ve Triton
+# Önce Ölç, Sonra Kernel Yaz: Benchmark, Profiler, torch.compile ve Triton
 
 Bir önceki derste fusion'ın, tiling'in, coalescing'in neden hızlandırdığını anlatan güzel bir hikaye dinledim. Ama hikaye ile ölçüm aynı şey değil. "Fusion 5 kat hızlandırır" cümlesi, kendi kartımda kendi kodumla çalıştırana kadar benim için sadece bir iddia. Altıncı ders tam bunu yapıyor: Önce nasıl doğru ölçeceğimizi, sonra `torch.compile`'ın ne yaptığını ve en sonunda elle Triton kernel'ları yazmayı gösteriyor.
 

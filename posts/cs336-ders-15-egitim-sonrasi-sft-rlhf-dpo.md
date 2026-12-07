@@ -1,12 +1,12 @@
 ---
-title: "CS336 Ders 15: Pretraining Bitti, Peki Modeli Nasıl Asistana Çeviriyoruz? SFT, RLHF ve DPO"
+title: "Pretraining Bitti, Peki Modeli Nasıl Asistana Çeviriyoruz? SFT, RLHF ve DPO"
 date: "2026-12-07"
 excerpt: "Stanford CS336 Ders 15 notlarım: ham bir dil modelini talimat izleyen bir asistana çeviren SFT, midtraining, RLHF ve DPO adımlarını, küçük sayısal örneklerle ve nerede yanılttıklarıyla birlikte anlattım."
 tags: ["LLM", "CS336", "Post-training", "SFT", "RLHF", "DPO"]
 published: true
 ---
 
-# CS336 Ders 15: Pretraining Bitti, Peki Modeli Nasıl Asistana Çeviriyoruz? SFT, RLHF ve DPO
+# Pretraining Bitti, Peki Modeli Nasıl Asistana Çeviriyoruz? SFT, RLHF ve DPO
 
 Kendi küçük fine-tuning deneylerimi yaparken aklıma hep şu soru takılıyordu: Elimde, internetten öğrendiği her şeyi "devam ettirebilen" bir model var. Ona "Bana sağlıklı kalmak için üç tavsiye ver" yazdığımda bazen cevap vermiyor, soruyu başka sorularla sürdürüyor. Bunu bir asistana çevirmek için tam olarak **ne yapıyoruz?** Hangi veriyle, hangi kayıp fonksiyonuyla, ve neden tek bir adım yetmiyor?
 

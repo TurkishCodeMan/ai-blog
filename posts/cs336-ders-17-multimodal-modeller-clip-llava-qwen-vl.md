@@ -1,12 +1,12 @@
 ---
-title: "CS336 Ders 17: Bir Resim Kaç Token Eder? CLIP'ten LLaVA'ya, Qwen-VL'den Chameleon'a Multimodal Modeller"
+title: "Bir Resim Kaç Token Eder? CLIP'ten LLaVA'ya, Qwen-VL'den Chameleon'a Multimodal Modeller"
 date: "2026-12-07"
 excerpt: "Stanford CS336 Ders 17 notlarım: Transformer'a görüntü nasıl yedirilir? CLIP ve SigLIP kayıpları, LLaVA ve AnyRes ile çözünürlük, Qwen-VL'de dinamik çözünürlük ve Chameleon'daki ayrık token yaklaşımı, token sayılarını hesaplayarak."
 tags: ["LLM", "CS336", "Multimodal", "CLIP", "VLM"]
 published: true
 ---
 
-# CS336 Ders 17: Bir Resim Kaç Token Eder? CLIP'ten LLaVA'ya, Qwen-VL'den Chameleon'a Multimodal Modeller
+# Bir Resim Kaç Token Eder? CLIP'ten LLaVA'ya, Qwen-VL'den Chameleon'a Multimodal Modeller
 
 Aynı ekran görüntüsünü iki farklı vision-language modeline (VLM) verdiğini düşün: Biri küçük yazıları okuyabiliyor, öbürü görüntüyü bulanık bir şeymiş gibi geçiyor. Üstelik fiyat ve gecikme de görüntünün boyutuna göre değişiyor. Neden? Cevap, görüntünün modele **kaç token olarak** girdiğinde yatıyor.
 

@@ -35,7 +35,7 @@ export default function Header() {
         <div className="tools">
           <nav className="nav">
             <Link href="/" className={!isAbout ? "on" : ""}>{t("nav_blog")}</Link>
-            <Link href="/#cs336">CS336</Link>
+            <Link href="/#cs336">{t("nav_series")}</Link>
             <Link href="/about/" className={isAbout ? "on" : ""}>{t("nav_about")}</Link>
             <a href="https://turkishcodeman.github.io/">{t("site_link")}</a>
           </nav>

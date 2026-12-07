@@ -1,5 +1,5 @@
 ---
-title: "CS336 Ders 1: API Varken Dil Modelini Neden Sıfırdan Kurarız? Büyük Resim, 6ND ve BPE"
+title: "API Varken Dil Modelini Neden Sıfırdan Kurarız? Büyük Resim, 6ND ve BPE"
 date: "2026-12-07"
 excerpt: "Stanford CS336 (Spring 2026) ilk dersinin notları: 'understanding via building' fikri, verimlilik odaklı bakış, 6ND ile ilk bütçe hesabı ve elle çalıştırdığım küçük bir BPE örneği."
 tags: ["CS336", "LLM", "Tokenization", "BPE", "Dil Modelleri"]

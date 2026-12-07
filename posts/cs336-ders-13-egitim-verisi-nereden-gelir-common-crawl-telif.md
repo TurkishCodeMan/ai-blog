@@ -1,5 +1,5 @@
 ---
-title: "CS336 Ders 13: Eğitim Verisi Nereden Geliyor? Common Crawl, Kitaplar, Kod ve Telif Meselesi"
+title: "Eğitim Verisi Nereden Geliyor? Common Crawl, Kitaplar, Kod ve Telif Meselesi"
 date: "2026-12-07"
 excerpt: "'Modeller tüm internetle eğitiliyor' cümlesi neden yanlış? Stanford CS336 Ders 13 notlarım: crawler'ın sınırları, telif ve fair use, Common Crawl, Wikipedia, GitHub ve C4'ten FineWeb, DCLM ve Nemotron-CC'ye veri kümelerinin evrimi."
 tags: ["LLM", "Pretraining", "Data", "Common Crawl", "CS336"]

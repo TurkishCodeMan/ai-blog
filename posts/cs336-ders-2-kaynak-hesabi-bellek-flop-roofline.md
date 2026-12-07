@@ -1,5 +1,5 @@
 ---
-title: "CS336 Ders 2: Eğitime Başlamadan Kâğıt Üzerinde Hesap: Bellek, FLOP ve Roofline"
+title: "Eğitime Başlamadan Kâğıt Üzerinde Hesap: Bellek, FLOP ve Roofline"
 date: "2026-12-07"
 excerpt: "Stanford CS336 ikinci dersinin notları: dtype'lar, 6ND'nin türetilmesi, MFU'nun paydası, aritmetik yoğunluk ve eğitim belleği. Kendi GPU ölçümlerimle, hesabın nerede tuttuğunu ve nerede yanılttığını anlatıyorum."
 tags: ["CS336", "PyTorch", "FLOPs", "MFU", "Roofline", "Mixed Precision"]

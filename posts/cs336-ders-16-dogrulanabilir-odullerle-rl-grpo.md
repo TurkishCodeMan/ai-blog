@@ -1,12 +1,12 @@
 ---
-title: "CS336 Ders 16: Doğrulanabilir Ödüllerle RL, GRPO'nun Avantajı Nereden Geliyor ve Nerede Yanıltıyor?"
+title: "Doğrulanabilir Ödüllerle RL, GRPO'nun Avantajı Nereden Geliyor ve Nerede Yanıltıyor?"
 date: "2026-12-07"
 excerpt: "Stanford CS336 Ders 16 notlarım: PPO'dan GRPO'ya geçiş, grup içi z-skoru avantajı, baseline ve uzunluk yanlılığı tartışması, ayrıca R1, Kimi K1.5 ve Qwen3 vaka çalışmaları. Sayısal örneklerle."
 tags: ["LLM", "CS336", "Reinforcement Learning", "GRPO", "RLVR", "Reasoning"]
 published: true
 ---
 
-# CS336 Ders 16: Doğrulanabilir Ödüllerle RL, GRPO'nun Avantajı Nereden Geliyor ve Nerede Yanıltıyor?
+# Doğrulanabilir Ödüllerle RL, GRPO'nun Avantajı Nereden Geliyor ve Nerede Yanıltıyor?
 
 Bir önceki derste RLHF'in en can sıkıcı yanını görmüştük: Ödül modeli gürültülü bir vekil olduğu için, optimizasyonu uzattıkça gerçek kalite bir noktadan sonra geriliyor. O zaman akla gelen soru şu: **Ödülü vekil olmaktan çıkarıp, bire bir istediğimiz şey haline getirebilir miyim?** Matematik sorusunun cevabı ya doğrudur ya yanlış; kodun testleri ya geçer ya geçmez. Bunun adı **RLVR** (reinforcement learning from verifiable rewards).
 

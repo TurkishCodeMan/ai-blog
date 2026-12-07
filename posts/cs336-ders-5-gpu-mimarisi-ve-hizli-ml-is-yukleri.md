@@ -1,12 +1,12 @@
 ---
-title: "CS336 Ders 5: GPU Neden Bazen Çok Hızlı, Bazen Yavaş? Roofline, Tiling ve Wave Quantization"
+title: "GPU Neden Bazen Çok Hızlı, Bazen Yavaş? Roofline, Tiling ve Wave Quantization"
 date: "2026-12-07"
 excerpt: "Aynı FLOP sayısına sahip iki iş neden çok farklı sürede bitiyor? Stanford CS336 beşinci dersin notları: GPU mimarisi, compute intensity, fusion, recomputation, coalescing, tiling, wave quantization ve FlashAttention'ın online softmax numarası."
 tags: ["GPU", "CS336", "Performance", "FlashAttention", "Systems"]
 published: true
 ---
 
-# CS336 Ders 5: GPU Neden Bazen Çok Hızlı, Bazen Yavaş? Roofline, Tiling ve Wave Quantization
+# GPU Neden Bazen Çok Hızlı, Bazen Yavaş? Roofline, Tiling ve Wave Quantization
 
 Bir matris çarpımı yazdın ve boyutu 1792'den 1793'e çıkardın. Hesap miktarı neredeyse hiç değişmedi, ama süre belirgin biçimde sıçradı. Ya da elinde aynı FLOP sayısına sahip iki işlem var ve biri ötekinden kat kat yavaş. "GPU'nun kafası karışık" demek kolay, ama bu davranışların hepsinin bir açıklaması var.
 

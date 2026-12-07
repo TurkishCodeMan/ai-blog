@@ -1,12 +1,12 @@
 ---
-title: "CS336 Ders 4: Attention'a Alternatifler ve Mixture of Experts, Maliyeti Mimariyle Düşürmek"
+title: "Attention'a Alternatifler ve Mixture of Experts, Maliyeti Mimariyle Düşürmek"
 date: "2026-12-07"
 excerpt: "Context uzadıkça attention pahalılaşıyor, FFN katmanı ise parametre ile FLOP'u birbirine bağlıyor. Stanford CS336 dördüncü dersin notları: linear attention, Mamba-2, Gated DeltaNet, hibrit modeller, sparse attention ve MoE, hepsi sayısal örneklerle."
 tags: ["LLM", "CS336", "Attention", "Mixture of Experts", "Mamba", "Architecture"]
 published: true
 ---
 
-# CS336 Ders 4: Attention'a Alternatifler ve Mixture of Experts, Maliyeti Mimariyle Düşürmek
+# Attention'a Alternatifler ve Mixture of Experts, Maliyeti Mimariyle Düşürmek
 
 Bir modeli 128 bin token'lık context ile servis etmeye karar verdiğin anı düşün. Eğitim tamam, ağırlıklar hazır. Ama iki şey canını sıkıyor: Attention'ın maliyeti context ile karesel büyüyor, KV cache de her token için biraz daha şişiyor. Öte yandan modelin kalitesini artırmak istiyorsun ve "daha çok parametre" dediğin anda her token için ödediğin FLOP da artıyor.
 

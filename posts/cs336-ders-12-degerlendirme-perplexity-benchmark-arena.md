@@ -1,5 +1,5 @@
 ---
-title: "CS336 Ders 12: Bir Model 'İyi' mi? Perplexity, Benchmark'lar, Arena ve Değerlendirmeye Güvenmenin Sınırları"
+title: "Bir Model 'İyi' mi? Perplexity, Benchmark'lar, Arena ve Değerlendirmeye Güvenmenin Sınırları"
 date: "2026-12-07"
 excerpt: "İki model arasında yüzde 2'lik bir fark varsa hangisi gerçekten daha iyi? Stanford CS336 Ders 12 notlarım: perplexity, sınav tipi benchmark'lar, Arena ve LLM-as-judge, agent değerlendirmesi, contamination ve güven aralıkları."
 tags: ["LLM", "Evaluation", "Benchmark", "CS336"]

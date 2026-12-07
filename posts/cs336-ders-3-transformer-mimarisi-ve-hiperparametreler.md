@@ -1,5 +1,5 @@
 ---
-title: "CS336 Ders 3: Modern Transformer Neden Böyle? Pre-Norm, RMSNorm, SwiGLU, RoPE ve Hiperparametreler"
+title: "Modern Transformer Neden Böyle? Pre-Norm, RMSNorm, SwiGLU, RoPE ve Hiperparametreler"
 date: "2026-12-07"
 excerpt: "Stanford CS336 üçüncü dersinin notları: büyük dil modellerinin ortak mimari seçimlerinin gerekçesi, d_ff ve derinlik oranlarının aritmetiği, softmax kararlılık hileleri ve GQA'nın KV cache hesabı."
 tags: ["CS336", "Transformer", "RMSNorm", "SwiGLU", "RoPE", "Hiperparametreler"]

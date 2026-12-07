@@ -27,7 +27,7 @@ export default function HomePage() {
         <p className="lead">{t("hero_subtitle")}</p>
         <div className="hero-stats">
           <div><b>{total}</b><span>{t("posts_count")}</span></div>
-          <div><b>{series.length}</b><span>CS336</span></div>
+          <div><b>{series.length}</b><span>{t("series_kicker")}</span></div>
         </div>
       </section>
 
@@ -42,7 +42,7 @@ export default function HomePage() {
             <Link key={p.slug} href={`/blog/${p.slug}/`} className="srow">
               <span className="n">{String(lectureNumber(p)).padStart(2, "0")}</span>
               <div>
-                <h3>{p.title.replace(/^CS336 Ders \d+:\s*/, "")}</h3>
+                <h3>{p.title}</h3>
                 <p>{p.excerpt}</p>
               </div>
               <span className="t">{readingMinutes(p)} {t("min_read")}</span>
