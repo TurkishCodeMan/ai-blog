@@ -53,6 +53,21 @@ export const translations = {
     edit_post: "Yazıyı Düzenle",
     new_post: "Yeni Yazı",
 
+    // New design
+    nav_site: "Ana sayfa",
+    series_kicker: "Ders notları",
+    series_title: "Stanford CS336: Sıfırdan Dil Modeli",
+    series_desc: "Dersin her haftası için bir yazı: formüller, sayısal örnekler ve dürüst notlar.",
+    other_title: "Diğer yazılar",
+    all_tags: "Tümü",
+    min_read: "dk okuma",
+    prev_post: "← Önceki",
+    next_post: "Sonraki →",
+    series_label: "CS336 · Ders",
+    posts_count: "yazı",
+    lang_note: "Yazılar Türkçe.",
+    site_link: "Ana sayfa ↗",
+    elsewhere: "Başka yerlerde",
     // Footer
     footer_rights: "Tüm hakları saklıdır.",
   },
@@ -108,6 +123,21 @@ export const translations = {
     edit_post: "Edit Post",
     new_post: "New Post",
 
+    // New design
+    nav_site: "Home",
+    series_kicker: "Course notes",
+    series_title: "Stanford CS336: Language Modeling from Scratch",
+    series_desc: "One post per lecture: formulas, worked numbers and honest caveats.",
+    other_title: "Other posts",
+    all_tags: "All",
+    min_read: "min read",
+    prev_post: "← Previous",
+    next_post: "Next →",
+    series_label: "CS336 · Lecture",
+    posts_count: "posts",
+    lang_note: "Posts are written in Turkish.",
+    site_link: "Home ↗",
+    elsewhere: "Elsewhere",
     // Footer
     footer_rights: "All rights reserved.",
   },

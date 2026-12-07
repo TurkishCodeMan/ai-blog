@@ -6,37 +6,29 @@ import { LocaleProvider } from "../lib/locale-context";
 
 export const metadata: Metadata = {
   title: {
-    default: "Hüseyin Altıkulaç — AI Blog",
+    default: "AI Blog — Hüseyin Altıkulaç",
     template: "%s | Hüseyin Altıkulaç",
   },
-  description: "Personal blog — technology, thoughts and experiences",
+  description:
+    "Yapay zekâ mühendisliği, LLM eğitimi ve Stanford CS336 ders notları. Hüseyin Altıkulaç'ın blog'u.",
+  icons: { icon: "/ai-blog/profile.jpg" },
 };
 
-export default function RootLayout({
-  children,
-}: {
-  children: React.ReactNode;
-}) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="tr" suppressHydrationWarning>
       <head>
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{var t=localStorage.getItem("theme");if(!t){t=window.matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"}document.documentElement.setAttribute("data-theme",t)}catch(e){document.documentElement.setAttribute("data-theme","dark")}`,
+            __html: `try{var t=localStorage.getItem("theme");if(!t){t=window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.setAttribute("data-theme",t)}catch(e){document.documentElement.setAttribute("data-theme","light")}`,
           }}
-        />
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link
-          href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Fira+Code:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap"
-          rel="stylesheet"
         />
       </head>
       <body>
         <LocaleProvider>
-          <div className="min-h-screen flex flex-col">
+          <div className="page">
             <Header />
-            <main className="flex-1">{children}</main>
+            <main>{children}</main>
             <Footer />
           </div>
         </LocaleProvider>
@@ -44,4 +36,3 @@ export default function RootLayout({
     </html>
   );
 }
-
